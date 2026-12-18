@@ -442,11 +442,7 @@ object DeviceSessions {
                             observer,
                         )
                     }
-                    try {
-                        upload(SdkConflictPolicy.OVERWRITE_WHEN_SUPPORTED)
-                    } catch (cause: SdkOperationException.Unsupported) {
-                        upload(SdkConflictPolicy.REPLACE_WITH_BACKUP)
-                    }
+                    upload(SdkConflictPolicy.FAIL)
                     Log.i("InkReaderUpload", "SDK upload succeeded: name=${file.name}")
                     BookUploadOutcome(file.name, true)
                 } catch (cause: CancellationException) {

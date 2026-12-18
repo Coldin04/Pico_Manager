@@ -201,6 +201,7 @@ jobs:
         with:
           tag_name: ${{ github.ref_name }}
           generate_release_notes: true
+          body: ${{ github.ref_name == 'Android-v0.1.7' && '更新了InkReaderLink的版本，支持更多固件' || '' }}
           draft: true
           prerelease: ${{ steps.app-version.outputs.prerelease }}
           files: |

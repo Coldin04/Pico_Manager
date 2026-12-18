@@ -182,6 +182,7 @@ struct FileManagementView: View {
                     canDelete: manager.supports("files.delete"),
                     canDownload: manager.supports("files.download"),
                     canMove: manager.supports("files.move"),
+                    showParentPaths: !manager.supports("files.list.directories"),
                     isMutating: manager.isMutating,
                     onRefresh: refreshAsync,
                     onOpenDirectory: { selectedDirectoryPath = $0 },

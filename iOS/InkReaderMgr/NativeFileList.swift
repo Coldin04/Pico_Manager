@@ -9,6 +9,7 @@ struct NativeFileList: UIViewControllerRepresentable {
     let canDelete: Bool
     let canDownload: Bool
     let canMove: Bool
+    let showParentPaths: Bool
     let isMutating: Bool
     let onRefresh: () async -> Void
     let onOpenDirectory: (String) -> Void
@@ -72,12 +73,20 @@ struct NativeFileList: UIViewControllerRepresentable {
                     Label(entry.name, systemImage: "folder")
                 } else {
                     HStack {
-                        Label(entry.name, systemImage: "doc")
-                            .lineLimit(1)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Label(entry.name, systemImage: "doc")
+                                .lineLimit(1)
+                            let parentPath = (entry.path as NSString).deletingLastPathComponent
+                            if parent.showParentPaths && parentPath != "/" && !parentPath.isEmpty {
+                                Text(parentPath).font(.footnote).foregroundStyle(.secondary).lineLimit(1)
+                            }
+                        }
                         Spacer(minLength: 8)
-                        Text(ByteCountFormatter.string(fromByteCount: Int64(entry.size), countStyle: .file))
-                            .font(.footnote)
-                            .foregroundStyle(.secondary)
+                        if entry.size != UInt64.max {
+                            Text(ByteCountFormatter.string(fromByteCount: Int64(clamping: entry.size), countStyle: .file))
+                                .font(.footnote)
+                                .foregroundStyle(.secondary)
+                        }
                     }
                 }
             }

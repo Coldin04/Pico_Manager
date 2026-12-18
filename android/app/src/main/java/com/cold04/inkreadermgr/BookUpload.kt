@@ -178,7 +178,7 @@ fun reviewBookFiles(files: List<BookUploadFile>, profile: SdkDeviceProfile): Boo
             unsupported += file.name
         } else {
             accepted += file
-            if (formats.acceptsAnyUploadFormat && extension !in readableExtensions) mayNotBeReadable += file.name
+            if (extension !in readableExtensions) mayNotBeReadable += file.name
         }
     }
     return BookUploadReview(accepted, unsupported, mayNotBeReadable)

@@ -75,6 +75,7 @@ private fun FontManagementPage(onBack: () -> Unit) {
     val canManage = activeDevice != null && "fonts.list" in capabilities
     val canUpload = "fonts.upload" in capabilities && fontExtensions.isNotEmpty()
     val canDelete = "fonts.delete" in capabilities
+    val familyRequired = "fonts.upload.family" in capabilities
     val scope = rememberCoroutineScope()
     var catalog by remember(activeDevice?.saved?.id) { mutableStateOf<SdkFontCatalog?>(null) }
     var loading by remember(activeDevice?.saved?.id) { mutableStateOf(false) }
@@ -182,7 +183,7 @@ private fun FontManagementPage(onBack: () -> Unit) {
                         },
                         trailingContent = {
                             Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                                if (canUpload) IconButton(
+                                if (canUpload && familyRequired) IconButton(
                                     onClick = {
                                         requestedFamilyName = family.name
                                         filePicker.launch(arrayOf("*/*"))
@@ -207,7 +208,7 @@ private fun FontManagementPage(onBack: () -> Unit) {
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(selected.name, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    OutlinedTextField(
+                    if (familyRequired) OutlinedTextField(
                         value = familyName,
                         onValueChange = { familyName = it },
                         label = { Text("字体族") },
@@ -218,7 +219,7 @@ private fun FontManagementPage(onBack: () -> Unit) {
             },
             confirmButton = {
                 TextButton(
-                    enabled = !busy && familyName.isNotBlank(),
+                    enabled = !busy && (!familyRequired || familyName.isNotBlank()),
                     onClick = {
                         if (busy) return@TextButton
                         busy = true

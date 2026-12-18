@@ -173,12 +173,21 @@ fun DeviceFileBrowser(
                             )
                         },
                         supportingContent = {
-                            if (!directory) Text(
-                                formatFileSize(entry.size),
-                                color = MaterialTheme.colorScheme.onSurfaceVariant.copy(
-                                    alpha = if (mode == FileBrowserMode.SelectDirectory) 0.45f else 1f,
-                                ),
-                            )
+                            if (!directory) {
+                                val parentPath = if (currentDirectory == null && "files.list.directories" !in capabilities) {
+                                    entry.path.substringBeforeLast('/', "").trim('/')
+                                } else ""
+                                val details = listOfNotNull(
+                                    parentPath.takeIf { it.isNotEmpty() },
+                                    entry.size.takeIf { it != ULong.MAX_VALUE }?.let(::formatFileSize),
+                                )
+                                if (details.isNotEmpty()) Text(
+                                    details.joinToString(" · "),
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant.copy(
+                                        alpha = if (mode == FileBrowserMode.SelectDirectory) 0.45f else 1f,
+                                    ),
+                                )
+                            }
                         },
                         trailingContent = if (directory) {
                             {

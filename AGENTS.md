@@ -69,7 +69,7 @@
 
 ## 可扩展性
 
-- 欢迎贡献 Read Pico、CrossPoint 之外的设备或固件支持，建议在SDK仓库写明能力和逻辑，APP仓库只负责界面实现。新增 App 平台时，使用该平台的原生开发方式，并保持本文件的能力驱动原则。
+- 欢迎贡献设备或固件支持，建议在SDK仓库写明能力和逻辑，APP仓库只负责界面实现。新增 App 平台时，使用该平台的原生开发方式，并保持本文件的能力驱动原则。
 - 新设备协议与设备专属行为应优先落在 `InkReaderLink` 的 adapter/设备定义中；App 使用统一模型渲染。
 - 修改 SDK 时，固件实现必须集中在 `inkreaderlink-core/src/adapters/<firmware>/`：连接解析、认证/会话、请求/响应、错误语义、分页、握手、限制及恢复全部由对应 adapter 负责。`DeviceClient` 只处理通用能力检查、输入校验、修改操作串行化和统一委派；禁止添加固件专属字段、凭据键、endpoint 或按设备身份选择业务流程的分支。
 - 固件类型必须按 SDK 的 `deviceType` / adapter 标识识别，不能从网页标题、产品名称或品牌文案推断。特别是 PageRest 网页标题中出现的“小纸 Pico”或“Read Pico”不代表它属于 Read Pico 固件；Pico Page、PageRest、Read Pico 和 Pico Manager 是不同名称与身份。
