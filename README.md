@@ -24,13 +24,20 @@ Copyright (C) 2026 Coldin04
 
 - [JustRead](https://flasher.smn.icu/)
 - [Read Pico 官方固件](https://github.com/MindReset/read_pico_firmware)
-- [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader)
-- [CrossMux](https://github.com/0x1abin/crossmux) 
-- [RickyOS](http://chinoryunqin.github.io/RickyOS-site)
-- [KiikoRead](https://github.com/wegooo-cell/read-pico-reader)
-- [WhiteOS](https://446599.github.io/whiteos/)
+- [Lumi](https://sb.hi.cn/)
 - [Pico Page](https://picopage.wulu.zone/install/)
 - [PageRest](https://pico.gofree.kdns.fr/)
+- [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader)
+- [CrossMux](https://github.com/0x1abin/crossmux)（使用 CrossPoint 适配器）
+- [RickyOS](https://rickyaistudio.com/en/install.html)（使用 CrossPoint 适配器）
+- [KiikoRead](https://github.com/wegooo-cell/read-pico-reader)
+- [WhiteOS](https://446599.github.io/whiteos/install/)
+- [if-ink OS](https://ifink.revcloud.top/install/)
+- [Folio Book](https://esp-flasher.app.workbuddy.host/?sharecode=EKWWZFP3R3)
+- [AuraReader](https://aurareader.cn/)
+- [页间 Folio](https://qmqsu.github.io/folio/)
+- [XH View OS](https://xhfo.net/projects/read-pico/manage/)
+- [YanReader](https://autumnc.github.io/YanReader-pico/)
   
 ## 声明
 
