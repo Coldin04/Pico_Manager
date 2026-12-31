@@ -1,5 +1,7 @@
 # iOS SDK integration
 
+Both iOS targets use the project development team by default. To select a different team locally without changing the Xcode project, create `iOS/Signing.local.xcconfig` with `DEVELOPMENT_TEAM = YOUR_TEAM_ID`. This file is ignored by Git and applies to both the app and Share Extension. Configure matching App Group permissions for the selected team.
+
 The iOS app and the native Share Extension link the locally built `InkReaderLinkFFI.xcframework` and compile the same generated `InkReaderLink.swift` UniFFI bindings from `Shared/Generated/InkReaderLink`. Device management and staged-file handling live in `Shared/DeviceManager.swift`, so both targets call the same SDK interface and capability checks. The framework and generated FFI headers are build outputs and are ignored by Git.
 
 The app and Share Extension use the `group.com.cold04.InkReaderMgr` App Group to share saved device configuration. Development and distribution provisioning profiles must include this App Group. The extension presents its own device connection and send flow because iOS does not allow a Share Extension to directly launch its containing app.
