@@ -36,6 +36,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		C1D9AC104501000000000010 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = SOURCE_ROOT; };
 		8281FB0C30788EA700B07BF6 /* InkReaderManager.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = InkReaderManager.icon; sourceTree = "<group>"; };
 		82D3427F3071F0BA001E4916 /* InkReaderMgr.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InkReaderMgr.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A7C4C8B130A511E10048C935 /* Frameworks/InkReaderLinkFFI.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Frameworks/InkReaderLinkFFI.xcframework; sourceTree = SOURCE_ROOT; };
@@ -79,6 +80,7 @@
 		82D342763071F0BA001E4916 = {
 			isa = PBXGroup;
 			children = (
+				C1D9AC104501000000000010 /* Signing.xcconfig */,
 				82D342813071F0BA001E4916 /* InkReaderMgr */,
 				C1D9AC104501000000000002 /* Shared */,
 				C1D9AC104501000000000003 /* ShareExtension */,
@@ -339,6 +341,7 @@
 		};
 		82D3428B3071F0BC001E4916 /* Debug configuration for PBXNativeTarget "InkReaderMgr" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C1D9AC104501000000000010 /* Signing.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = InkReaderManager;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -346,7 +349,6 @@
 				CODE_SIGN_ENTITLEMENTS = InkReaderMgr.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = M4RV94BZFK;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
@@ -385,6 +387,7 @@
 		};
 		82D3428C3071F0BC001E4916 /* Release configuration for PBXNativeTarget "InkReaderMgr" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C1D9AC104501000000000010 /* Signing.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = InkReaderManager;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -392,7 +395,6 @@
 				CODE_SIGN_ENTITLEMENTS = InkReaderMgr.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = M4RV94BZFK;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
@@ -431,12 +433,12 @@
 		};
 		C1D9AC10450100000000000E /* Debug configuration for PBXNativeTarget "PicoManagerShare" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C1D9AC104501000000000010 /* Signing.xcconfig */;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = ShareExtension.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = M4RV94BZFK;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "$(SRCROOT)/ShareExtension-Info.plist";
@@ -467,12 +469,12 @@
 		};
 		C1D9AC10450100000000000F /* Release configuration for PBXNativeTarget "PicoManagerShare" */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C1D9AC104501000000000010 /* Signing.xcconfig */;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = ShareExtension.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = M4RV94BZFK;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "$(SRCROOT)/ShareExtension-Info.plist";

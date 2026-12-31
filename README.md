@@ -5,10 +5,10 @@
   <p>原生 Android / iOS 应用 · 多固件适配 · 由 InkReaderLink 驱动</p>
   <p>
     <a href="https://github.com/Coldin04/Pico_Manager/releases">下载</a>
+    · <a href="https://testflight.apple.com/join/nyBNFBhU">iOS TestFlight</a>
     · <a href="#设备连接">了解设备连接</a>
     · <a href="https://github.com/Coldin04/InkReaderLink">查看 InkReaderLink</a>
   </p>
-  iOS版本暂未上架，可下载ipa自签
 </div>
 <br><br>
 Pico Manager 是一款可供多种固件使用的墨水屏管理应用，支持Android 与 iOS。

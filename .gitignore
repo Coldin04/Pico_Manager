@@ -13,6 +13,7 @@ iOS/Frameworks/
 # Xcode user-specific state
 **/xcuserdata/
 *.xcuserstate
+iOS/Signing.local.xcconfig
 
 # Locally generated UniFFI headers (the Swift binding is tracked separately)
 iOS/Shared/Generated/InkReaderLink/InkReaderLinkFFI.h
